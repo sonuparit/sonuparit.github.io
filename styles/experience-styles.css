@@ -22,6 +22,7 @@
 }
 
 .experience-container {
+    font-size: 1.5rem;
     width: 90%;
     max-width: 1050px;
     display: flex;
