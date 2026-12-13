@@ -30,6 +30,7 @@
 }
 
 .experience-card {
+    font-size: 1.5rem;
     background: var(--neutral-color-2);
     border-radius: 20px;
     padding: 30px;
