@@ -37,12 +37,20 @@
     margin: 0;
 }
 
+.contact-detail>a{
+    color: var(--secondary-color);
+}
+
 .mailandmobile {
     display: flex;
     flex-direction: column;
     gap: 10px;
     margin: 0;
     font-size: 1.2rem;
+}
+
+.contacts {
+    color: var(--primary-color);
 }
 
 .copy-text {
