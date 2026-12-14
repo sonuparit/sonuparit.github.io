@@ -86,3 +86,32 @@ function showMore()
     //shows the #more
     document.getElementById('more').style.display = "block";
 }
+
+document.querySelectorAll('.contact-detail').forEach(detail => {
+
+    const button = detail.querySelector('.copy-btn');
+    const text = detail.querySelector('.copy-text');
+
+    async function copyValue() {
+        const value = button.dataset.copy;
+
+        try {
+            await navigator.clipboard.writeText(value);
+
+            button.classList.add('copied');
+            button.innerHTML = '<i class="fa-solid fa-check"></i>';
+
+            setTimeout(() => {
+                button.classList.remove('copied');
+                button.innerHTML = '<i class="fa-regular fa-copy"></i>';
+            }, 1500);
+
+        } catch (error) {
+            console.error('Clipboard copy failed:', error);
+        }
+    }
+
+    button.addEventListener('click', copyValue);
+    text.addEventListener('click', copyValue);
+
+});
